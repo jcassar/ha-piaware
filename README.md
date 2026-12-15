@@ -49,6 +49,11 @@ green, so one automation covers all four. CPU temperature and load come along.
 **🛰️ Not just PiAware.** It works with dump1090-fa on its own, and with readsb and tar1090 too. It finds the
 receiver's data on its own, and creates only the entities that the receiver actually reports.
 
+**🗺️ A dashboard with the live map.** Pair it with jchisholm59's
+[SkyAware Card](https://github.com/jchisholm59/adsb-monitor) for the map, the flights and their FlightAware links,
+and frame it with PiAware's health, the counts, a link to your *My ADS-B Statistics* page and the history graphs.
+Ready to paste: [a dashboard](https://github.com/jcassar/ha-piaware/blob/main/docs/dashboard.md)
+
 ## Safe to try
 
 - **Free and open source.** GPL-3.0 licensed, no account, nothing leaves your network.
@@ -79,6 +84,7 @@ Done. Your receiver is in Settings → Devices & services → PiAware.
   covers the usual suspects; for the rest, [open an issue](https://github.com/jcassar/ha-piaware/issues).
 - **Documentation:** [entities](https://github.com/jcassar/ha-piaware/blob/main/docs/entities.md),
   [installation](https://github.com/jcassar/ha-piaware/blob/main/docs/installation.md),
+  [dashboard](https://github.com/jcassar/ha-piaware/blob/main/docs/dashboard.md),
   [troubleshooting](https://github.com/jcassar/ha-piaware/blob/main/docs/troubleshooting.md).
 - **Privacy:** the diagnostics download leaves out the receiver's location, the aircraft positions and your
   FlightAware account.
