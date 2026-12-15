@@ -19,7 +19,7 @@
         "default": "mdi:airplane-marker"
       },
       "aircraft_mlat": {
-        "default": "mdi:triangulate"
+        "default": "mdi:vector-triangle"
       },
       "aircraft_tisb": {
         "default": "mdi:radar"
@@ -75,7 +75,7 @@
         }
       },
       "mlat_status": {
-        "default": "mdi:triangulate",
+        "default": "mdi:vector-triangle",
         "state": {
           "amber": "mdi:alert",
           "red": "mdi:alert-octagon"
