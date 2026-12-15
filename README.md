@@ -107,4 +107,9 @@ FlightAware are FlightAware's trademarks. The names are used here only to say wh
 
 ## License
 
-MIT
+Copyright (C) 2026 JP
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option)
+any later version. It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; see the
+[GNU General Public License](LICENSE) for more details.
