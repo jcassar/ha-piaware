@@ -15,6 +15,8 @@ they make one dashboard:
   your original SkyAware page in a tab.
 - **History:** aircraft and messages over 24 hours, and the signal, noise and range over 7 days.
 
+![The PiAware dashboard: PiAware's, FlightAware's, MLAT's and the radio's statuses, links to My ADS-B Statistics, SkyAware and FlightAware's live map, the aircraft counts, message rate, range and signal, and their history. The SkyAware Card's live map, which goes between the counts and the history, is left out of this picture.](https://raw.githubusercontent.com/jcassar/ha-piaware/main/images/screenshot_dashboard.png)
+
 ## What it needs
 
 Four cards from the Marketplace (HACS). Thanks to their authors:
@@ -309,57 +311,58 @@ views:
                 type: line
                 group_by: *every10min
 
-          # Signal and noise over 7 days (mini-graph-card).
-          - type: custom:mini-graph-card
+          # Signal, noise and range over 7 days (mini-graph-card), side by side.
+          - type: grid
+            columns: 2
+            square: false
             grid_options:
-              columns: 18  # half the width: this section is 3 columns of 12
-              rows: 4
-            name: Signal and noise, 7 days
-            icon: mdi:signal
-            hours_to_show: 168
-            points_per_hour: 1
-            aggregate_func: avg
-            group_by: hour
-            line_width: 2
-            show:
-              fill: false
-              legend: true
-              labels: false
-              points: false
-              state: true
-            entities:
-              - entity: sensor.piaware_192_168_1_50_signal
-                name: Signal
-                color: "#00897b"
-              - entity: sensor.piaware_192_168_1_50_noise
-                name: Noise
-                color: "#9e9e9e"
-              - entity: sensor.piaware_192_168_1_50_peak_signal
-                name: Peak
-                color: "#e0a100"
+              columns: full
+            cards:
+              # Signal and noise over 7 days (mini-graph-card).
+              - type: custom:mini-graph-card
+                name: Signal and noise, 7 days
+                icon: mdi:signal
+                hours_to_show: 168
+                points_per_hour: 1
+                aggregate_func: avg
+                group_by: hour
+                line_width: 2
+                show:
+                  fill: false
+                  legend: true
+                  labels: false
+                  points: false
+                  state: true
+                entities:
+                  - entity: sensor.piaware_192_168_1_50_signal
+                    name: Signal
+                    color: "#00897b"
+                  - entity: sensor.piaware_192_168_1_50_noise
+                    name: Noise
+                    color: "#9e9e9e"
+                  - entity: sensor.piaware_192_168_1_50_peak_signal
+                    name: Peak
+                    color: "#e0a100"
 
-          # Range over 7 days: the farthest aircraft of each hour (mini-graph-card).
-          - type: custom:mini-graph-card
-            grid_options:
-              columns: 18  # half the width: this section is 3 columns of 12
-              rows: 4
-            name: Range, 7 days
-            icon: mdi:map-marker-distance
-            hours_to_show: 168
-            points_per_hour: 1
-            aggregate_func: max
-            group_by: hour
-            line_width: 2
-            lower_bound: 0
-            show:
-              fill: fade
-              legend: false
-              labels: false
-              points: false
-              state: true
-            entities:
-              - entity: sensor.piaware_192_168_1_50_range
-                color: "#e0a100"
+              # Range over 7 days: the farthest aircraft of each hour (mini-graph-card).
+              - type: custom:mini-graph-card
+                name: Range, 7 days
+                icon: mdi:map-marker-distance
+                hours_to_show: 168
+                points_per_hour: 1
+                aggregate_func: max
+                group_by: hour
+                line_width: 2
+                lower_bound: 0
+                show:
+                  fill: fade
+                  legend: false
+                  labels: false
+                  points: false
+                  state: true
+                entities:
+                  - entity: sensor.piaware_192_168_1_50_range
+                    color: "#e0a100"
 ```
 
 ## Notes

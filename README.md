@@ -54,6 +54,8 @@ receiver's data on its own, and creates only the entities that the receiver actu
 and frame it with PiAware's health, the counts, a link to your *My ADS-B Statistics* page and the history graphs.
 Ready to paste: [a dashboard](https://github.com/jcassar/ha-piaware/blob/main/docs/dashboard.md)
 
+![The PiAware dashboard: PiAware's, FlightAware's, MLAT's and the radio's statuses, links to My ADS-B Statistics, SkyAware and FlightAware's live map, the aircraft counts, message rate, range and signal, and their history. The SkyAware Card's live map, which goes between the counts and the history, is left out.](https://raw.githubusercontent.com/jcassar/ha-piaware/main/images/screenshot_dashboard.png)
+
 ## Safe to try
 
 - **Free and open source.** GPL-3.0 licensed, no account, nothing leaves your network.
