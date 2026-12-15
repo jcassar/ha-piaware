@@ -32,6 +32,13 @@ def _state(hass: HomeAssistant, entry: MockConfigEntry, platform: str, key: str)
     return hass.states.get(entity_id)
 
 
+def _device(hass: HomeAssistant, entry: MockConfigEntry) -> dr.DeviceEntry:
+    """The receiver's device (async_get_device is refused by recent Home Assistant versions)."""
+    devices = dr.async_entries_for_config_entry(dr.async_get(hass), entry.entry_id)
+    assert len(devices) == 1 and devices[0].identifiers == {(DOMAIN, entry.entry_id)}
+    return devices[0]
+
+
 async def _tick(hass: HomeAssistant, freezer: FrozenDateTimeFactory, delta: timedelta) -> None:
     freezer.tick(delta)
     async_fire_time_changed(hass)
@@ -80,7 +87,7 @@ async def test_setup_piaware(hass: HomeAssistant, setup_integration: MockConfigE
         assert entity_id and hass.states.get(entity_id) is None
         assert er.async_get(hass).async_get(entity_id).disabled_by is er.RegistryEntryDisabler.INTEGRATION
 
-    device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, entry.entry_id)})
+    device = _device(hass, entry)
     assert device.name == "PiAware (piaware.test)"
     assert (device.manufacturer, device.model, device.sw_version) == ("FlightAware", "PiAware", "11.1")
     assert device.configuration_url == f"{URL}/skyaware/"
@@ -146,7 +153,7 @@ async def test_setup_readsb(hass: HomeAssistant, aioclient_mock: AiohttpClientMo
     assert nearest["registration"] == "N123TS" and nearest["on_ground"] is True
     assert "altitude_ft" not in nearest
 
-    device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, entry.entry_id)})
+    device = _device(hass, entry)
     assert (device.manufacturer, device.model) == (None, "ADS-B receiver")
     assert device.sw_version == "wiedehopf git: 3.14.1641"
     assert device.configuration_url == f"{READSB_URL}/tar1090/"

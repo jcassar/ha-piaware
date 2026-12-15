@@ -1,6 +1,9 @@
 {
   "domain": "piaware",
   "name": "PiAware",
+  "categories": [
+    "computers_network.monitoring"
+  ],
   "codeowners": [
     "@jcassar"
   ],
