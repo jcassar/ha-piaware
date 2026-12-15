@@ -1,0 +1,99 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "problem": {
+        "default": "mdi:radar"
+      },
+      "emergency": {
+        "default": "mdi:airplane-alert",
+        "state": {
+          "off": "mdi:airplane"
+        }
+      }
+    },
+    "sensor": {
+      "aircraft": {
+        "default": "mdi:airplane"
+      },
+      "aircraft_with_position": {
+        "default": "mdi:airplane-marker"
+      },
+      "aircraft_mlat": {
+        "default": "mdi:triangulate"
+      },
+      "aircraft_tisb": {
+        "default": "mdi:radar"
+      },
+      "max_range": {
+        "default": "mdi:map-marker-distance"
+      },
+      "nearest_aircraft": {
+        "default": "mdi:airplane-landing"
+      },
+      "messages_total": {
+        "default": "mdi:message-processing"
+      },
+      "message_rate": {
+        "default": "mdi:message-fast"
+      },
+      "positions_rate": {
+        "default": "mdi:crosshairs-gps"
+      },
+      "signal": {
+        "default": "mdi:signal"
+      },
+      "noise": {
+        "default": "mdi:waveform"
+      },
+      "peak_signal": {
+        "default": "mdi:signal-cellular-3"
+      },
+      "strong_signals": {
+        "default": "mdi:signal-variant"
+      },
+      "new_tracks": {
+        "default": "mdi:map-marker-path"
+      },
+      "max_distance_stats": {
+        "default": "mdi:map-marker-distance"
+      },
+      "gain": {
+        "default": "mdi:tune-vertical"
+      },
+      "piaware_status": {
+        "default": "mdi:raspberry-pi",
+        "state": {
+          "amber": "mdi:alert",
+          "red": "mdi:alert-octagon"
+        }
+      },
+      "flightaware_status": {
+        "default": "mdi:cloud-check",
+        "state": {
+          "amber": "mdi:cloud-alert",
+          "red": "mdi:cloud-off"
+        }
+      },
+      "mlat_status": {
+        "default": "mdi:triangulate",
+        "state": {
+          "amber": "mdi:alert",
+          "red": "mdi:alert-octagon"
+        }
+      },
+      "radio_status": {
+        "default": "mdi:antenna",
+        "state": {
+          "amber": "mdi:alert",
+          "red": "mdi:alert-octagon"
+        }
+      },
+      "cpu_load": {
+        "default": "mdi:cpu-64-bit"
+      },
+      "last_boot": {
+        "default": "mdi:restart"
+      }
+    }
+  }
+}

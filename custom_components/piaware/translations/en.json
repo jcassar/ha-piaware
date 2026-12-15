@@ -1,0 +1,175 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "PiAware",
+        "description": "Connect to an ADS-B receiver on your network: PiAware (SkyAware), dump1090-fa, or readsb with tar1090. Nothing is needed on the receiver; its map page's data is read as it is.",
+        "data": {
+          "url": "URL"
+        },
+        "data_description": {
+          "url": "The receiver's address, for example http://192.168.1.50 (or http://piaware if your network's DNS knows that name). A port or a path such as /skyaware may be added; the data folder is found on its own."
+        }
+      },
+      "reconfigure": {
+        "title": "PiAware",
+        "description": "Change the receiver's address.",
+        "data": {
+          "url": "URL"
+        },
+        "data_description": {
+          "url": "The receiver's address, for example http://192.168.1.50 (or http://piaware if your network's DNS knows that name). A port or a path such as /skyaware may be added; the data folder is found on its own."
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Enter an http:// or https:// address.",
+      "cannot_connect": "Cannot reach this address. If you used a name such as piaware, try the receiver's IP address.",
+      "not_found": "The address answers, but no receiver data (receiver.json) was found under /skyaware/data, /dump1090-fa/data, /tar1090/data or /data. Add the map page's path to the address.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This receiver is already set up.",
+      "reconfigure_successful": "The address was changed."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "problem": {
+        "name": "Problem",
+        "state_attributes": {
+          "problems": {
+            "name": "Problems"
+          }
+        }
+      },
+      "emergency": {
+        "name": "Emergency squawk",
+        "state_attributes": {
+          "aircraft": {
+            "name": "Aircraft"
+          }
+        }
+      }
+    },
+    "sensor": {
+      "aircraft": {
+        "name": "Aircraft"
+      },
+      "aircraft_with_position": {
+        "name": "Aircraft with position"
+      },
+      "aircraft_mlat": {
+        "name": "Aircraft by MLAT"
+      },
+      "aircraft_tisb": {
+        "name": "Aircraft by TIS-B"
+      },
+      "max_range": {
+        "name": "Range"
+      },
+      "nearest_aircraft": {
+        "name": "Nearest aircraft"
+      },
+      "messages_total": {
+        "name": "Messages"
+      },
+      "message_rate": {
+        "name": "Message rate"
+      },
+      "positions_rate": {
+        "name": "Position rate"
+      },
+      "signal": {
+        "name": "Signal"
+      },
+      "noise": {
+        "name": "Noise"
+      },
+      "peak_signal": {
+        "name": "Peak signal"
+      },
+      "strong_signals": {
+        "name": "Strong signals"
+      },
+      "new_tracks": {
+        "name": "New tracks"
+      },
+      "max_distance_stats": {
+        "name": "Range (last minute)"
+      },
+      "gain": {
+        "name": "Gain"
+      },
+      "piaware_status": {
+        "name": "PiAware",
+        "state": {
+          "green": "OK",
+          "amber": "Warning",
+          "red": "Error"
+        },
+        "state_attributes": {
+          "message": {
+            "name": "Message"
+          }
+        }
+      },
+      "flightaware_status": {
+        "name": "FlightAware connection",
+        "state": {
+          "green": "OK",
+          "amber": "Warning",
+          "red": "Error"
+        },
+        "state_attributes": {
+          "message": {
+            "name": "Message"
+          }
+        }
+      },
+      "mlat_status": {
+        "name": "MLAT",
+        "state": {
+          "green": "OK",
+          "amber": "Warning",
+          "red": "Error"
+        },
+        "state_attributes": {
+          "message": {
+            "name": "Message"
+          }
+        }
+      },
+      "radio_status": {
+        "name": "Radio",
+        "state": {
+          "green": "OK",
+          "amber": "Warning",
+          "red": "Error"
+        },
+        "state_attributes": {
+          "message": {
+            "name": "Message"
+          }
+        }
+      },
+      "cpu_temperature": {
+        "name": "CPU temperature"
+      },
+      "cpu_load": {
+        "name": "CPU load"
+      },
+      "last_boot": {
+        "name": "Last boot"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "Cannot reach the receiver: {error}"
+    },
+    "cannot_read": {
+      "message": "Cannot read {file}: {error}"
+    }
+  }
+}

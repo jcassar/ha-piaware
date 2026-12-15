@@ -1,0 +1,523 @@
+{
+ "latest": {
+  "start": 1899999990.0,
+  "end": 1900000000.0,
+  "local": {
+   "samples_processed": 144048128,
+   "samples_dropped": 0,
+   "modeac": 0,
+   "modes": 1602617,
+   "bad": 6655102,
+   "unknown_icao": 651534,
+   "accepted": [
+    1150,
+    50
+   ],
+   "signal": -14.2,
+   "noise": -30.5,
+   "peak_signal": -2.1,
+   "strong_signals": 3,
+   "gain_db": 49.6
+  },
+  "remote": {
+   "modeac": 0,
+   "modes": 0,
+   "bad": 0,
+   "unknown_icao": 0,
+   "accepted": [
+    0,
+    0
+   ]
+  },
+  "cpr": {
+   "surface": 0,
+   "airborne": 160,
+   "global_ok": 150,
+   "global_bad": 0,
+   "global_range": 0,
+   "global_speed": 0,
+   "global_skipped": 0,
+   "local_ok": 10,
+   "local_aircraft_relative": 0,
+   "local_receiver_relative": 0,
+   "local_skipped": 0,
+   "local_range": 0,
+   "local_speed": 0,
+   "filtered": 0
+  },
+  "altitude_suppressed": 0,
+  "cpu": {
+   "demod": 20574,
+   "reader": 10844,
+   "background": 1030
+  },
+  "tracks": {
+   "all": 7,
+   "single_message": 2,
+   "unreliable": 2
+  },
+  "messages": 200,
+  "messages_by_df": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "last1min": {
+  "start": 1899999940.0,
+  "end": 1900000000.0,
+  "local": {
+   "samples_processed": 144048128,
+   "samples_dropped": 0,
+   "modeac": 0,
+   "modes": 1602617,
+   "bad": 6655102,
+   "unknown_icao": 651534,
+   "accepted": [
+    1150,
+    50
+   ],
+   "signal": -14.2,
+   "noise": -30.5,
+   "peak_signal": -2.1,
+   "strong_signals": 3,
+   "gain_db": 49.6
+  },
+  "remote": {
+   "modeac": 0,
+   "modes": 0,
+   "bad": 0,
+   "unknown_icao": 0,
+   "accepted": [
+    0,
+    0
+   ]
+  },
+  "cpr": {
+   "surface": 0,
+   "airborne": 160,
+   "global_ok": 150,
+   "global_bad": 0,
+   "global_range": 0,
+   "global_speed": 0,
+   "global_skipped": 0,
+   "local_ok": 10,
+   "local_aircraft_relative": 0,
+   "local_receiver_relative": 0,
+   "local_skipped": 0,
+   "local_range": 0,
+   "local_speed": 0,
+   "filtered": 0
+  },
+  "altitude_suppressed": 0,
+  "cpu": {
+   "demod": 20574,
+   "reader": 10844,
+   "background": 1030
+  },
+  "tracks": {
+   "all": 7,
+   "single_message": 2,
+   "unreliable": 2
+  },
+  "messages": 1200,
+  "messages_by_df": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "adaptive": {
+   "gain_db": 49.6,
+   "dynamic_range_limit_db": 49.6,
+   "gain_changes": 0,
+   "loud_undecoded": 0,
+   "loud_decoded": 0,
+   "noise_dbfs": -34.1,
+   "gain_seconds": [
+    [
+     49.6,
+     60
+    ]
+   ]
+  }
+ },
+ "last5min": {
+  "start": 1899999700.0,
+  "end": 1900000000.0,
+  "local": {
+   "samples_processed": 144048128,
+   "samples_dropped": 0,
+   "modeac": 0,
+   "modes": 1602617,
+   "bad": 6655102,
+   "unknown_icao": 651534,
+   "accepted": [
+    1150,
+    50
+   ],
+   "signal": -14.2,
+   "noise": -30.5,
+   "peak_signal": -2.1,
+   "strong_signals": 3,
+   "gain_db": 49.6
+  },
+  "remote": {
+   "modeac": 0,
+   "modes": 0,
+   "bad": 0,
+   "unknown_icao": 0,
+   "accepted": [
+    0,
+    0
+   ]
+  },
+  "cpr": {
+   "surface": 0,
+   "airborne": 160,
+   "global_ok": 150,
+   "global_bad": 0,
+   "global_range": 0,
+   "global_speed": 0,
+   "global_skipped": 0,
+   "local_ok": 10,
+   "local_aircraft_relative": 0,
+   "local_receiver_relative": 0,
+   "local_skipped": 0,
+   "local_range": 0,
+   "local_speed": 0,
+   "filtered": 0
+  },
+  "altitude_suppressed": 0,
+  "cpu": {
+   "demod": 20574,
+   "reader": 10844,
+   "background": 1030
+  },
+  "tracks": {
+   "all": 7,
+   "single_message": 2,
+   "unreliable": 2
+  },
+  "messages": 6000,
+  "messages_by_df": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "adaptive": {
+   "gain_db": 49.6,
+   "dynamic_range_limit_db": 49.6,
+   "gain_changes": 0,
+   "loud_undecoded": 0,
+   "loud_decoded": 0,
+   "noise_dbfs": -34.1,
+   "gain_seconds": [
+    [
+     49.6,
+     60
+    ]
+   ]
+  }
+ },
+ "last15min": {
+  "start": 1899999100.0,
+  "end": 1900000000.0,
+  "local": {
+   "samples_processed": 144048128,
+   "samples_dropped": 0,
+   "modeac": 0,
+   "modes": 1602617,
+   "bad": 6655102,
+   "unknown_icao": 651534,
+   "accepted": [
+    1150,
+    50
+   ],
+   "signal": -14.2,
+   "noise": -30.5,
+   "peak_signal": -2.1,
+   "strong_signals": 3,
+   "gain_db": 49.6
+  },
+  "remote": {
+   "modeac": 0,
+   "modes": 0,
+   "bad": 0,
+   "unknown_icao": 0,
+   "accepted": [
+    0,
+    0
+   ]
+  },
+  "cpr": {
+   "surface": 0,
+   "airborne": 160,
+   "global_ok": 150,
+   "global_bad": 0,
+   "global_range": 0,
+   "global_speed": 0,
+   "global_skipped": 0,
+   "local_ok": 10,
+   "local_aircraft_relative": 0,
+   "local_receiver_relative": 0,
+   "local_skipped": 0,
+   "local_range": 0,
+   "local_speed": 0,
+   "filtered": 0
+  },
+  "altitude_suppressed": 0,
+  "cpu": {
+   "demod": 20574,
+   "reader": 10844,
+   "background": 1030
+  },
+  "tracks": {
+   "all": 7,
+   "single_message": 2,
+   "unreliable": 2
+  },
+  "messages": 18000,
+  "messages_by_df": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "adaptive": {
+   "gain_db": 49.6,
+   "dynamic_range_limit_db": 49.6,
+   "gain_changes": 0,
+   "loud_undecoded": 0,
+   "loud_decoded": 0,
+   "noise_dbfs": -34.1,
+   "gain_seconds": [
+    [
+     49.6,
+     60
+    ]
+   ]
+  }
+ },
+ "total": {
+  "start": 1890000000.0,
+  "end": 1900000000.0,
+  "local": {
+   "samples_processed": 144048128,
+   "samples_dropped": 0,
+   "modeac": 0,
+   "modes": 1602617,
+   "bad": 6655102,
+   "unknown_icao": 651534,
+   "accepted": [
+    1150,
+    50
+   ],
+   "signal": -14.2,
+   "noise": -30.5,
+   "peak_signal": -2.1,
+   "strong_signals": 3,
+   "gain_db": 49.6
+  },
+  "remote": {
+   "modeac": 0,
+   "modes": 0,
+   "bad": 0,
+   "unknown_icao": 0,
+   "accepted": [
+    0,
+    0
+   ]
+  },
+  "cpr": {
+   "surface": 0,
+   "airborne": 160,
+   "global_ok": 150,
+   "global_bad": 0,
+   "global_range": 0,
+   "global_speed": 0,
+   "global_skipped": 0,
+   "local_ok": 10,
+   "local_aircraft_relative": 0,
+   "local_receiver_relative": 0,
+   "local_skipped": 0,
+   "local_range": 0,
+   "local_speed": 0,
+   "filtered": 0
+  },
+  "altitude_suppressed": 0,
+  "cpu": {
+   "demod": 20574,
+   "reader": 10844,
+   "background": 1030
+  },
+  "tracks": {
+   "all": 7,
+   "single_message": 2,
+   "unreliable": 2
+  },
+  "messages": 20804511,
+  "messages_by_df": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "adaptive": {
+   "gain_db": 49.6,
+   "dynamic_range_limit_db": 49.6,
+   "gain_changes": 0,
+   "loud_undecoded": 0,
+   "loud_decoded": 0,
+   "noise_dbfs": -34.1,
+   "gain_seconds": [
+    [
+     49.6,
+     60
+    ]
+   ]
+  }
+ }
+}

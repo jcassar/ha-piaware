@@ -1,0 +1,30 @@
+{
+ "now": 1900000000.0,
+ "last1min": {
+  "start": 1899999940.0,
+  "end": 1900000000.0,
+  "messages": 600,
+  "max_distance": 152000,
+  "local": {
+   "blocks_processed": 1000,
+   "blocks_dropped": 0,
+   "modes": 1000,
+   "bad": 10,
+   "accepted": [
+    590,
+    10
+   ],
+   "signal": -12.0,
+   "peak_signal": -1.5,
+   "strong_signals": 2
+  },
+  "cpr": {
+   "global_ok": 80,
+   "local_ok": 5
+  },
+  "tracks": {
+   "all": 4,
+   "single_message": 1
+  }
+ }
+}
