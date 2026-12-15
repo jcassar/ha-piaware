@@ -107,7 +107,7 @@ FlightAware are FlightAware's trademarks. The names are used here only to say wh
 
 ## License
 
-Copyright (C) 2026 JP
+Copyright (C) JP Cassar, Cassar & Son Industries L.L.C.
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
 Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option)
