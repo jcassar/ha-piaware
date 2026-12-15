@@ -10,6 +10,9 @@ CONF_DATA_PATH = "data_path"
 
 DEFAULT_URL = "http://piaware"
 
+# The icon set (piaware:logo), served by Home Assistant.
+ICONS_URL = "/piaware/piaware-icons.js"
+
 # Where the receiver's JSON lives, relative to the URL entered: SkyAware (PiAware's dump1090-fa), dump1090-fa
 # on its own, tar1090 (readsb), readsb's or dump1090's bare web server. The first that answers wins.
 DATA_PATHS = ("/skyaware/data", "/dump1090-fa/data", "/tar1090/data", "/data", "/dump1090/data")

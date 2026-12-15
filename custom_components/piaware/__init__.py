@@ -5,13 +5,23 @@ from __future__ import annotations
 from homeassistant.const import CONF_URL, Platform
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ConfigEntryNotReady
+from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
+from homeassistant.helpers.typing import ConfigType
 
 from .api import PiAwareClient, PiAwareError
 from .const import CONF_DATA_PATH, DOMAIN
 from .coordinator import PiAwareConfigEntry, PiAwareRuntime, as_number, make_coordinators
+from .frontend import async_register_icons
 
 PLATFORMS: list[Platform] = [Platform.BINARY_SENSOR, Platform.SENSOR]
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
+
+
+async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
+    """Loads the icon set in the frontend: piaware:logo."""
+    await async_register_icons(hass)
+    return True
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: PiAwareConfigEntry) -> bool:

@@ -34,7 +34,7 @@ monitor service, and everything else it can do (phone alerts, coverage, the cock
 ## Add it
 
 1. **Settings → Dashboards → Add dashboard → New dashboard from scratch**, named for example *PiAware*, with the
-   icon `mdi:airplane-marker`.
+   icon `piaware:logo`.
 2. Open it, **✏️ → ⋮ → Raw configuration editor**, and paste the YAML below.
 3. Replace, everywhere:
    - `piaware_192_168_1_50` with your receiver's prefix. Open **Settings → Devices & services → PiAware**, the
@@ -140,7 +140,7 @@ button_card_templates:
 views:
   - title: PiAware
     path: piaware
-    icon: mdi:airplane-marker
+    icon: piaware:logo
     type: sections
     max_columns: 3
     sections:
@@ -366,6 +366,9 @@ views:
 
 - **The SkyAware Card's own settings** (range rings, trail length, refresh rate, internet lookups, its optional
   monitor service) are in [its README](https://github.com/jchisholm59/adsb-monitor#card-options).
+- **The PiAware icon** is there for any icon field: `piaware:logo`, the CSI monitor with the radar, in one colour
+  that follows your theme. For the dashboard in the sidebar: **Settings → Dashboards**, the dashboard, **Icon**:
+  `piaware:logo`. Restart Home Assistant once after installing or updating the integration, and reload the page.
 - **On a phone**, the sections view stacks the cards: the pills and tiles come first, then the map.
 - **The Problem sensor** (`binary_sensor.piaware_192_168_1_50_problem`) is on when any of the four pills is not
   green: one automation can tell you, with its `problems` attribute saying which and why.
