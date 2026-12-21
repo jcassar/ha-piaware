@@ -123,7 +123,7 @@ class StatsData:
         gain = as_number(local.get("gain_db"))
         if gain is None:
             gain = as_number((last.get("adaptive") or {}).get("gain_db"))
-        dist = as_number(last.get("max_distance"))  # readsb: metres
+        dist = as_number(last.get("max_distance"))  # readsb: meters
         return cls(
             message_rate=rate,
             signal=as_number(local.get("signal")),

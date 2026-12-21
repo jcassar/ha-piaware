@@ -48,7 +48,7 @@ monitor service, and everything else it can do (phone alerts, coverage, the cock
 
 ```yaml
 button_card_templates:
-  # PiAware's statuses: a coloured pill, as on the SkyAware page.
+  # PiAware's statuses: a colored pill, as on the SkyAware page.
   piaware_status:
     show_icon: true
     show_name: true
@@ -83,7 +83,7 @@ button_card_templates:
         - font-weight: 700
         - color: "[[[ return variables.color ]]]"
 
-  # A number over a small label, with a coloured top edge.
+  # A number over a small label, with a colored top edge.
   piaware_tile:
     show_icon: false
     show_state: true
@@ -369,7 +369,7 @@ views:
 
 - **The SkyAware Card's own settings** (range rings, trail length, refresh rate, internet lookups, its optional
   monitor service) are in [its README](https://github.com/jchisholm59/adsb-monitor#card-options).
-- **The PiAware icon** is there for any icon field: `piaware:logo`, the CSI monitor with the radar, in one colour
+- **The PiAware icon** is there for any icon field: `piaware:logo`, the CSI monitor with the radar, in one color
   that follows your theme. For the dashboard in the sidebar: **Settings → Dashboards**, the dashboard, **Icon**:
   `piaware:logo`. Restart Home Assistant once after installing or updating the integration, and reload the page.
 - **On a phone**, the sections view stacks the cards: the pills and tiles come first, then the map.
